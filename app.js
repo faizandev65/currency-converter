@@ -7,7 +7,7 @@ const toCurr = document.querySelector("select[name='to']");
 const msg = document.querySelector(".msg");
 const amountInput = document.querySelector(".amount input");
 
-// 1️⃣ Dropdown me currencies bharna
+// Dropdown me currencies bharna
 for (let select of dropdowns) {
   for (let currCode in countryList) {
     let option = document.createElement("option");
@@ -29,7 +29,7 @@ for (let select of dropdowns) {
   });
 }
 
-// 2️⃣ Flag update function
+// Flag update function
 const updateFlag = (element) => {
   let currCode = element.value;
   let countryCode = countryList[currCode];
@@ -37,7 +37,7 @@ const updateFlag = (element) => {
   img.src = `https://flagsapi.com/${countryCode}/flat/64.png`;
 };
 
-// 3️⃣ Button click par conversion
+// Button click par conversion
 btn.addEventListener("click", async (evt) => {
   evt.preventDefault();
 
@@ -55,4 +55,5 @@ btn.addEventListener("click", async (evt) => {
   let finalAmount = (amount * rate).toFixed(2);
 
   msg.innerText = `${amount} ${fromCurr.value} = ${finalAmount} ${toCurr.value}`;
+
 });
