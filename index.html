@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Currency Exchange</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2 class="title">Global <span>Currency</span> Exchange</h2>
+      <p class="subtitle">Real-Time Exchange Rates</p>
+
+      <form>
+        <div class="amount">
+          <label>Enter Amount</label>
+          <input value="1" type="number" />
+        </div>
+
+        <div class="dropdown">
+          <div class="from">
+            <label>From</label>
+            <div class="select-container">
+              <img src="https://flagsapi.com/US/flat/64.png" />
+              <select name="from"></select>
+            </div>
+          </div>
+
+          <div class="swap-icon">
+            <i class="fa-solid fa-arrows-rotate"></i>
+          </div>
+
+          <div class="to">
+            <label>To</label>
+            <div class="select-container">
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select name="to"></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="msg">1 USD = 80 INR</div>
+
+        <button class="convert-btn">
+          Convert Now
+        </button>
+      </form>
+
+      <!-- CREDIT KEPT -->
+      <p class="credit">Crafted by <span>Md Faizan Mustafa</span></p>
+    </div>
+
+    <script src="codes.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
